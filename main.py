@@ -6,7 +6,6 @@ from typing import Any, Dict
 
 from weather_api import WeatherAPIError, fetch_weather
 
-# Color palette (modern slate dashboard)
 BG_COLOR = "#0F172A"
 CARD_COLOR = "#1E293B"
 ACCENT_COLOR = "#38BDF8"
@@ -57,7 +56,6 @@ class WeatherApp:
         container = tk.Frame(self.root, bg=BG_COLOR, padx=24, pady=20)
         container.pack(fill=tk.BOTH, expand=True)
 
-        # Header
         header = tk.Frame(container, bg=BG_COLOR)
         header.pack(fill=tk.X, pady=(0, 14))
 
@@ -77,7 +75,6 @@ class WeatherApp:
             bg=BG_COLOR,
         ).pack(side=tk.RIGHT, pady=(8, 0))
 
-        # Search Bar
         search_frame = tk.Frame(container, bg=BG_COLOR)
         search_frame.pack(fill=tk.X, pady=(0, 10))
 
@@ -113,7 +110,6 @@ class WeatherApp:
         )
         self.search_button.pack(side=tk.RIGHT)
 
-        # Status / Loading / Error Label
         self.status_label = tk.Label(
             container,
             textvariable=self.status_var,
@@ -124,7 +120,6 @@ class WeatherApp:
         )
         self.status_label.pack(fill=tk.X, pady=(0, 14))
 
-        # Hero Weather Card
         hero_card = tk.Frame(
             container,
             bg=CARD_COLOR,
@@ -189,7 +184,6 @@ class WeatherApp:
         )
         self.temp_label.pack(side=tk.LEFT)
 
-        # Metrics Grid (2 rows x 3 columns)
         metrics_frame = tk.Frame(container, bg=BG_COLOR)
         metrics_frame.pack(fill=tk.BOTH, expand=True)
 
